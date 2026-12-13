@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Новый год Вики</title><meta name="robots" content="noindex,nofollow">
@@ -102,7 +102,11 @@ body:before{content:'';position:fixed;inset:0;background:var(--poster) center/co
 .paperTop h2{margin:0;color:#764525;font:italic 26px Georgia,serif}
 #fold{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:none;background:transparent;color:#644528;font:28px/1 Arial;width:44px;padding:0}
 #verses{min-height:0;overflow:auto;overscroll-behavior:contain;padding:22px 10px 32px;background:linear-gradient(95deg,#efdbb94a,transparent 23% 78%,#efdbb94a);scrollbar-color:#bb9362 transparent;scrollbar-width:thin}
-#verses p{font:clamp(16px,4.95vw,22px)/1.52 Georgia,'Times New Roman',serif;letter-spacing:-.012em;text-align:left;width:min(100%,15.5em);max-width:none;margin:0 auto 1.3em;text-wrap:wrap}
+#verses p{font:clamp(16px,4.95vw,22px)/1.52 Georgia,'Times New Roman',serif;letter-spacing:-.012em;text-align:left;width:min(100%,15.5em);max-width:none;margin:0 auto 1.3em;text-wrap:balance}
+#verses .audi{display:flex;align-items:center;justify-content:center;gap:.45em;margin:.27em 0;color:#81441e;font:italic 1.48em/1.35 Georgia,serif;letter-spacing:.025em;white-space:nowrap}
+.audi::before,.audi::after{content:"";width:1.55em;height:1px;background:linear-gradient(90deg,transparent,#b78039)}
+.audi::after{transform:rotate(180deg)}
+.audi b{font:bold italic .93em Georgia,serif;color:#964328}
 #verses p:first-child:first-letter{color:#995328;font-weight:bold}
 #verses strong{color:#894920;font-weight:normal;font-style:italic}
 .ornament{display:flex;align-items:center;justify-content:center;gap:12px;color:#a87837;font-size:22px}
@@ -187,13 +191,41 @@ h1{white-space:nowrap;font-size:clamp(42px,6.9vw,108px)}
 <dialog id="letter" aria-labelledby="letterTitle">
 <div class="paperTop"><h2 id="letterTitle">Вике</h2><button id="fold" aria-label="Закрыть письмо">×</button><div id="progress"></div></div>
 <div id="verses" tabindex="0" role="region" aria-label="Текст письма">
-<p>Я знаю, ты продаёшь A5.<br>И это грустно. Но, поверь,<br>Машины — это лишь детали.<br><strong>А ты — гораздо больше.</strong> Дверь<br>Откроется в другое что-то.<br>И там не будет пустоты.</p>
-<p>Твой A5 ещё с тобой.<br>Она пока что под рукой.<br>Но даже если ты продашь —<br>Ты не потеряешь связь.<br>Она была твоим маршрутом,<br>А станет — памятью. И тут<br>Никакой грусти. Просто шаг<br>Вперёд. В новый день.</p>
-<p><strong>А я... я рядом.</strong> Это значит —<br>Не про работу. Про тепло.<br>Про то, что если станет пусто<br>Или захочешь просто так<br>Куда-то — ты ведь знаешь, кому<br>Позвонить. Я недалеко.<br>Не как машина. Как поддержка.</p>
-<p>И вот ещё, в конверте — это<br>Не «одолжение», не «долг».<br>Здоровье — важно. Это правда.<br>Возьми. И не переживай.<br>А если хочешь — отдавай<br>Потихоньку. Хочешь — нет.<br>Но главное — чтоб ты была<br><strong>Здорова.</strong></p>
-<p>Пусть будет снежно, но не тяжко.<br>Пусть будет новый день.</p>
+<p><strong>Вика, знаешь…</strong></p>
+<p>Я тут подумал,<br>что у машин всё-таки есть душа.<br>Иначе почему нам так грустно<br>с ними расставаться?</p>
+<p>Вот скажешь —<span class="audi"><span>«Audi <b>A5</b>»,</span></span>и кто-то представит красивую машину,<br>кто-то вспомнит звук мотора,<br>а ты, наверное, вспомнишь<br>целую маленькую жизнь.</p>
+<p>Сколько в ней осталось любимых песен,<br>мыслей, разговоров с самой собой,<br>маленьких побед и больших переживаний.</p>
+<p>И тех самых минут,<br>когда ты уже приехала,<br>но ещё немного сидишь за рулём,<br>потому что играет любимая песня.</p>
+<p>Наверное, поэтому и грустно.</p>
+<p>И если однажды твоя Audi<br>уедет уже без тебя,<br>пусть всё самое дорогое,<br>что было связано с ней,<br>останется с тобой.</p>
+<p>А знаешь, что мне нравится в дорогах?</p>
+<p>Ты никогда заранее не знаешь,<br>кого встретишь на следующем повороте.</p>
+<p>Вот и мы с тобой познакомились<br>совсем недавно.</p>
+<p>Казалось бы, обычное знакомство,<br>которых за год бывает немало.<br>А почему-то именно этому<br>я особенно рад.</p>
+<p>Мы только начали дружить,<br>ещё так мало знаем друг о друге.<br>И пусть всё идёт своим чередом.<br>Хорошие вещи вообще<br>не стоит торопить.</p>
+<p>Мне просто хочется,<br>чтобы ты чаще улыбалась,<br>поменьше переживала<br>и хотя бы иногда позволяла себе<br>не справляться со всем в одиночку.</p>
+<p>Я знаю, что сейчас у тебя<br>не самый простой период.</p>
+<p>Учёба, здоровье…<br>Столько всего, о чём приходится думать,<br>когда иногда хочется просто выдохнуть<br>и хоть ненадолго забыть обо всём.</p>
+<p>Я, к сожалению, не умею<br>решать все проблемы.<br>Не могу сдать за тебя экзамены,<br>не могу забрать себе твои переживания<br>или одним желанием сделать так,<br>чтобы ты была здорова.</p>
+<p>Но кое-что я всё-таки могу.</p>
+<p>Поэтому в этом конверте<br>есть ещё один небольшой подарок.</p>
+<p>На учёбу, на здоровье<br>или на то, что сейчас для тебя важнее.<br>Ты сама знаешь лучше.</p>
+<p>И, пожалуйста, не переживай<br>и не чувствуй себя обязанной.</p>
+<p>А если тебе очень захочется<br>чем-нибудь меня отблагодарить,<br>просто однажды скажи,<br>что с учёбой всё получилось,<br>а со здоровьем всё хорошо.</p>
+<p><strong>Мне этого будет более чем достаточно.</strong></p>
+<p>Мне просто хочется,<br>чтобы в новом году у тебя стало<br>хотя бы на одну заботу меньше<br>и хотя бы на одну причину<br>улыбнуться больше.</p>
+<p>И ещё…</p>
+<p>Если однажды тебе понадобится помощь<br>или просто захочется поговорить,<br>можешь написать мне.</p>
+<p>Не обязательно по работе.<br>Не обязательно по какому-то поводу.<br>Можно и просто так.</p>
+<p>Я буду рад.</p>
+<p>А в новом году я хочу пожелать тебе<br>побольше хороших дней,<br>спокойных вечеров,<br>любимых песен<br>и дорог, по которым хочется ехать.</p>
+<p>Пусть учёба даётся легче,<br>здоровье перестанет быть поводом<br>для беспокойства,<br>а мечты понемногу<br>становятся планами.</p>
+<p>Пусть рядом будут люди,<br>с которыми можно быть собой.</p>
+<p>И пусть однажды у тебя появится<br>ещё одна любимая машина,<br>в которой ты снова будешь сидеть<br>возле дома чуть дольше обычного,<br>потому что играет любимая песня.</p>
+<p>А этому году я уже благодарен<br>хотя бы за то,<br>что под его конец<br>мы с тобой познакомились.</p>
+<p><strong>Пусть будет тепло, но не жарко.<br>Пусть будет спокойно на душе.<br>И пусть всё у тебя получится.</strong></p>
 <div class="ornament" aria-hidden="true">✦</div>
-<div class="greeting">С Новым годом, Вика!</div>
+<div class="greeting">С Новым годом, Вика. 🤍</div>
 <button id="returnTree">К фотографиям</button>
 </div></dialog>
 <input type="file" accept="image/*" hidden>
